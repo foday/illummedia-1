@@ -1,0 +1,6 @@
+{
+  "name": "Illummedia",
+  "description": "A modern, AI-focused SEO marketing agency helping small businesses optimize for Generative Engines and build collaborative Semantic Mesh networks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
